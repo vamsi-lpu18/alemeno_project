@@ -1,0 +1,12 @@
+Django>=4.2
+djangorestframework
+pandas
+openpyxl
+pypdf
+celery
+redis
+fastapi==0.101.1
+uvicorn[standard]==0.22.0
+requests==2.31.0
+pytest==7.4.0
+pytest-cov
